@@ -1,0 +1,394 @@
+body {
+    margin: 0;
+    padding: 120px 40px 40px;
+    min-height: 100vh;
+
+    width: 100%;
+
+    background: linear-gradient(135deg, #ffffff 0%, #eff6fd 100%);
+    background-attachment: fixed;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    min-width: 320px;
+    min-width: 400px;
+    min-height: 400px;
+
+    background: linear-gradient(145deg, #318a8a, #2c7a7b);
+
+    border-radius: 22px;
+    align-items: center;
+
+    gap: 12px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+
+    padding: 25px;
+
+    position: relative;
+}
+
+.container2{
+    display: flex;
+    flex-direction: column;
+
+    min-width: 320px;
+    max-width: 900px;
+    min-height: 400px;
+
+    background: rgba(255,255,255,0.85);
+
+    backdrop-filter: blur(8px);
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    overflow-x: auto;
+
+    position: relative;
+}
+
+button {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    margin: 20px auto;
+    background: linear-gradient(135deg, #130e57, #1d1b7a);
+    letter-spacing: 1px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(19,14,87,0.25);
+    color: white;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+    height: 40px;
+    width: 200px;
+    font-size: 20px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+button:hover{
+    background-color: #4CAF50;
+    color: #4c344c;
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+    transform: translateY(-3px);
+}
+
+
+.extrato {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 350px;
+    text-align: center;
+    border-top: 8px solid #4CAF50; /* Cor de sucesso */
+}
+a {
+    display: inline-block;
+    position: absolute;
+    left: 20px;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background-color: #ffffff;
+    color: #4CAF50;
+    border: 2px solid #4CAF50;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+a:hover {
+    background-color: #4CAF50;
+    color: white;
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+    transform: translateY(-2px); /* Eleva levemente o botão */
+}
+
+/* Efeito ao clicar */
+a:active {
+    transform: translateY(0);
+}
+
+.titulo-movimentacoes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+
+
+header {
+    width: 100%;
+    position: fixed; /* Fixa o header no topo da tela */
+    top: 0;
+    left: 0;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Centraliza o H1 */
+}
+
+
+
+h1 {
+    display: grid;
+    font-size: 36px;
+    font-weight: 700;
+    color: #1f2d3d;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+p{
+    text-align: center;
+    font-size: 17px;
+    letter-spacing: 0.8px;
+    font-weight: 600;
+    color: #243447;
+    line-height: 1.5;
+}
+
+label {
+    text-align: left;
+    margin: 0 0 8px 4px;
+    border-radius: 12px;
+    font-size: 20px;
+    letter-spacing: 1.2px;
+    font-weight: initial;
+}
+
+input{
+    width: 200px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #d4dce4;
+    outline: none;
+    font-size: 14px;
+    transition: 0.25s ease;
+    background: white;
+}
+
+input:focus{
+    border-color: #2c7a7b;
+    box-shadow: 0 0 0 2px rgba(44,122,123,0.2);
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+th{
+    background: #1d1b7a;
+    color: white;
+    padding: 14px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+td{
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #e8edf3;
+    font-size: 14px;
+}
+
+tr:hover{
+    background: #f5f8fc;
+}
+
+.alerta {
+    color: #e74c3c !important; /* Vermelho vibrante */
+    font-size: 42px;           /* Aumenta o destaque */
+    text-shadow: 1px 1px 10px rgba(231, 76, 60, 0.3);
+}
+
+a.comprar{
+    display: grid;
+    position: static;
+    left: auto;
+    justify-self: center;
+}
+
+a.cadastro {
+    display: grid;
+    position: static;
+    left: auto;
+    justify-self: center;
+}
+
+.input-compra {
+    display: grid;
+}
+
+.form-compra {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.periodo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px){
+    body {
+        padding: 20px;
+        height: auto;
+    }
+
+    .extrato{
+        width: 100%;
+        max-width: 300px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+        text-align: center;
+
+    }
+
+    .valor {
+        font-size: 28px;
+    }
+
+    .alerta {
+        color: #e74c3c;
+        font-size: 30px;
+        text-shadow: 1px 1px 10px rgba(231, 76, 60, 0.3);
+    }
+}
+
+@media (max-width: 768px){
+
+    body{
+        height: auto;
+        padding: 120px 15px 30px;
+        overflow-x: hidden;
+    }
+
+    header{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        padding: 15px 10px;
+        background: white;
+        z-index: 1000;
+    }
+
+    h1{
+        font-size: 24px;
+        text-align: center;
+    }
+
+    a{
+        padding: 10px 18px;
+        font-size: 12px;
+    }
+
+    .container,
+    .container2{
+        position: static;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 15px 0;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .container{
+        left: auto;
+    }
+
+    .container2{
+        right: auto;
+    }
+
+    .titulo-movimentacoes{
+        width: 100%;
+    }
+
+    .periodo{
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .periodo input,
+    .periodo button{
+        width: 100%;
+    }
+
+    input{
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    button{
+        width: 100%;
+        font-size: 16px;
+    }
+
+    table{
+        width: 100%;
+        display: block;
+        overflow-x: auto;
+        border-collapse: collapse;
+        font-size: 14px;
+    }
+
+    th,
+    td{
+        padding: 10px;
+        white-space: nowrap;
+    }
+
+    p{
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .form-compra{
+        width: 100%;
+    }
+
+    .input-compra{
+        width: 100%;
+    }
+}

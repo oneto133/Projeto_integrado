@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ request.url_for('static', path='cadastro.css') }}">
+    <title>{{ title }}</title>
+</head>
+<body>
+    <header>
+        <a href="/">Voltar</a>
+        <h1>Bem vindo!</h1>
+    </header>
+    
+    <div class="container">
+        <div>
+            <p>Nome</p>
+            <input type="text">
+            <p>Nascimento</p>
+            <input type="date" id="data">
+            <p id="mensagem-data"></p>
+            <P>Telefone</P>
+            <input type="tel" id="tel">
+            <p id="mensagem-tel"></p>
+            <p>CPF</p>
+            <input type="text" name="" id="cpf" placeholder="Digite seu CPF">
+            <p id="mensagem-cpf"></p>
+            <button type="button" id="btn-cadastrar">Cadastrar</button>
+        </div>
+    </div>
+
+    <div class="container2">
+        <p>Faça seu cadastro</p>
+        <label>Sabia que quem faz parte da TechMarket tem cada vez mais chances de ter desconto?</label>
+        <label>Descubra agora!</label>
+        
+        <label></label>
+    </div>
+</body>
+
+<script src="{{ request.url_for('static', path='js/script.js')}}"></script>
+</html>

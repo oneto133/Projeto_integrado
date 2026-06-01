@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ request.url_for('static', path='extrato.css') }}">
+
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <a href="/" type="submit">Voltar</a>
+    </header>
+    <h1>Extrato responsivo</h1>
+    <div class="container" id="container">
+        <div class="extrato" id="extrato">
+            <p>Olá, Armando neto!</p>
+            <p class="valor {% if valor > 5000 %}alerta{% endif %}">{{ mensagem }}R${{ "%.2f" |format(valor) }}</p>
+            <p class="token">Identificação: {{ token }}</p>
+        </div>
+    </div>
+</body>
+</html>

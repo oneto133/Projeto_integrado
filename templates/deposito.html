@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ request.url_for('static', path='cadastro.css')}}">
+    <title>{{ title }}</title>
+</head>
+<body>
+        <header>
+        <a href="/">Voltar</a>
+        <h1>DEPÓSITO</h1>
+    </header>
+    <div class="container">
+        <div>
+            <p style="font-style: italic; font-size: 15px; padding: 10%;">Seu saldo atual é de {{ saldo }}</p>
+            <p></p>
+            <p></p>
+            <p>Insira o valor de depósito</p>
+            <form action="/ajuste" method="POST" class="form-compra">
+                <input type="number"
+                    step="0.01"
+                    name="valor"
+                    class="input-compra"
+                    placeholder="R$ 0,00"
+                    required>
+
+                <button type="submit", class="btn-comprar">
+                    Depositar
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+    <div class="container2">
+
+        <div class="titulo-movimentacoes">
+
+            <strong style="font-size: 150%;">Ultimas movimentações</strong>
+            <p>Informe um período para filtrar as movimentações</p>
+            <form action="/filtrar" method="GET" class="periodo">
+
+                <input type="date" name="data_inicio" required>
+
+                <input type="date" name="data_fim" required>
+
+                <button type="submit">
+                    Filtrar
+                </button>
+
+            </form>
+
+        </div>
+
+        <table border="10">
+            <tr>
+                <th>ID</th>
+                <th>Tipo</th>
+                <th>Valor</th>
+                <th>Data</th>
+            </tr>
+            {% for mov in transacoes %}
+            <tr>
+                <td>{{ mov.id }}</td>
+                <td>{{ mov.tipo }}</td>
+                <td>R$ {{ "%.2f"|format(mov.valor) }}</td>
+                <td>{{ mov.data }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+    
+</body>
+</html>
